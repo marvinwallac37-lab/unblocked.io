@@ -1,0 +1,72 @@
+[
+  {
+    "id": "dino-runner",
+    "title": "Dino Runner",
+    "category": "Arcade",
+    "tags": ["Arcade", "Offline"],
+    "icon": "🦖",
+    "url": "https://chromedino.com/",
+    "description": "The classic infinite runner. Jump over cacti and dodge pterodactyls.",
+    "isPro": true
+  },
+  {
+    "id": "classic-tetris",
+    "title": "Classic Tetris",
+    "category": "Puzzle",
+    "tags": ["Puzzle", "Retro"],
+    "icon": "🧱",
+    "url": "https://tetris.com/play-tetris",
+    "description": "The original tile-matching puzzle game that defined a generation.",
+    "isPro": false
+  },
+  {
+    "id": "neon-drift",
+    "title": "Neon Drift",
+    "category": "Racing",
+    "tags": ["Racing", "3D"],
+    "icon": "🏎️",
+    "url": "https://v6p9d9t4.ssl.hwcdn.net/html/1458231/index.html",
+    "description": "High-octane racing through a neon-soaked cityscape.",
+    "isPro": false
+  },
+  {
+    "id": "boxing-stars",
+    "title": "Boxing Stars",
+    "category": "Action",
+    "tags": ["Action", "Multi"],
+    "icon": "🥊",
+    "url": "https://www.gamepix.com/play/boxing-stars",
+    "description": "Rise through the ranks and become the ultimate boxing champion.",
+    "isPro": false
+  },
+  {
+    "id": "strike-pro",
+    "title": "Strike Pro",
+    "category": "Sports",
+    "tags": ["Sports", "Casual"],
+    "icon": "Bowling",
+    "url": "https://www.google.com/logos/2010/bowling10-i.html",
+    "description": "Classic bowling action. Aim, throw, and get that strike!",
+    "isPro": false
+  },
+  {
+    "id": "snake-classic",
+    "title": "Snake Classic",
+    "category": "Arcade",
+    "tags": ["Arcade", "Retro"],
+    "icon": "🐍",
+    "url": "https://www.google.com/logos/2010/pacman10-i.html",
+    "description": "The hungry snake returns. Eat the dots and grow longer.",
+    "isPro": true
+  },
+  {
+    "id": "ultrakill",
+    "title": "Ultrakill",
+    "category": "Action",
+    "tags": ["Action", "FPS", "Retro"],
+    "icon": "🔫",
+    "url": "https://3kh0-assets.github.io/ultrakill/",
+    "description": "High-speed, ultra-violent retro FPS action. Humanity is dead. Blood is fuel. Hell is full.",
+    "isPro": true
+  }
+]
